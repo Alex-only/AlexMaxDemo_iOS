@@ -1,0 +1,14 @@
+# Uncomment the next line to define a global platform for your project
+platform :ios, '13.0'
+
+target 'AlexMaxAdapter' do
+  # Comment the next line if you don't want to use dynamic frameworks
+  use_frameworks!
+  pod 'AppLovinSDK', '13.6.0'
+  
+#  pod 'AnyThinkSDK/binary', :path=> '../../AnyThinkSDK/'
+  
+  pod 'TopOnKSCrash', :path=> '../../../Vendor'  # AnyThinkSDK/sourcecode 依赖，未发布到 pod 源，只能本地 path
+  pod 'AnyThinkSDK/sourcecode', :path=> '../../AnyThinkSDK/'
+
+end
