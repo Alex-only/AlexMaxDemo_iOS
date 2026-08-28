@@ -32,7 +32,7 @@ Pod::Spec.new do |s|
 
   s.pod_target_xcconfig = { 'VALID_ARCHS' => 'x86_64 armv7 armv7s arm64' }
 
-  s.dependency  'AppLovinSDK','13.6.0'
+  s.dependency  'AppLovinSDK','13.6.4'
 
   s.subspec 'sourcecode' do |ss|
     ss.source_files = 'AlexMaxAdapter/**/*'

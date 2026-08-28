@@ -4,7 +4,7 @@ platform :ios, '13.0'
 target 'AlexMaxAdapter' do
   # Comment the next line if you don't want to use dynamic frameworks
   use_frameworks!
-  pod 'AppLovinSDK', '13.6.0'
+  pod 'AppLovinSDK', '13.6.4'
   
 #  pod 'AnyThinkSDK/binary', :path=> '../../AnyThinkSDK/'
   

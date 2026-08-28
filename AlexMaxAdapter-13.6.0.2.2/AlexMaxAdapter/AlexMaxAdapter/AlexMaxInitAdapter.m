@@ -226,7 +226,7 @@
 }
 
 + (nullable NSString *)adapterVersion {
-    return @"13.6.0.2.1";
+    return @"13.6.4.2.0";
 }
 
 + (NSString *)adapterProtocolVersion {
@@ -234,4 +234,3 @@
 }
 
 @end
-
