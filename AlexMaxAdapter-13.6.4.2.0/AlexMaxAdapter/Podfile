@@ -6,9 +6,7 @@ target 'AlexMaxAdapter' do
   use_frameworks!
   pod 'AppLovinSDK', '13.6.4'
   
-#  pod 'AnyThinkSDK/binary', :path=> '../../AnyThinkSDK/'
-  
-  pod 'TopOnKSCrash', :path=> '../../../Vendor'  # AnyThinkSDK/sourcecode 依赖，未发布到 pod 源，只能本地 path
-  pod 'AnyThinkSDK/sourcecode', :path=> '../../AnyThinkSDK/'
+  pod 'TPNiOS', '6.5.80' #(for TopOn)
+  #pod 'AnyThinkiOS', '6.5.60' #(for Taku)
 
 end
