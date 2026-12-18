@@ -1,0 +1,14 @@
+{
+  "pins" : [
+    {
+      "identity" : "applovin-max-swift-package",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/applovin/applovin-max-swift-package.git",
+      "state" : {
+        "revision" : "2e3247db5e93f46ec32adc0892f455cd460868d9",
+        "version" : "13.7.1"
+      }
+    }
+  ],
+  "version" : 2
+}
